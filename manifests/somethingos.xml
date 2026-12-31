@@ -6,7 +6,7 @@
     then run `repo sync`. See README.md for the full steps.
 -->
 <manifest>
-    <remote name="somethingos" fetch="https://github.com/Aurora-StFM" />
+    <remote name="somethingos" fetch="https://github.com/PolarisBa" />
     <remote name="gta4xlve-dev" fetch="https://github.com/gta4xlve-dev" />
 
     <!-- SomethingOS vendor layer (this repository) -->

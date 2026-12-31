@@ -51,7 +51,7 @@ mkdir -p .repo/local_manifests
 
 # 2. Add SomethingOS and the device trees
 curl -o .repo/local_manifests/somethingos.xml \
-  https://raw.githubusercontent.com/Aurora-StFM/SomethingOS/somethingos-22.2/manifests/somethingos.xml
+  https://raw.githubusercontent.com/PolarisBa/SomethingOS/somethingos-22.2/manifests/somethingos.xml
 repo sync -c -j$(nproc)
 
 # 3. Build
