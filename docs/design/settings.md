@@ -174,7 +174,7 @@ maximum). At those settings it is nearly identical to NDot.
   Typeface.NORMAL)`). Android reads only one such file and LineageOS already
   ships it (in `packages/overlays/Lineage`), so the entry is added in our
   fork of that repo,
-  [Aurora-StFM/android_packages_overlays_Lineage](https://github.com/Aurora-StFM/android_packages_overlays_Lineage)
+  [PolarisBa/android_packages_overlays_Lineage](https://github.com/PolarisBa/android_packages_overlays_Lineage)
   (branch `somethingos-24.0`).
 - Ship the OFL licence text alongside the font file.
 - Used for: large Settings page titles (only when Dot matrix title is

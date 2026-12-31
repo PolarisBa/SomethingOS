@@ -57,7 +57,7 @@ Not buildable yet; listed so the plan is visible.
 | --- | --- | --- | --- |
 | OnePlus Nord CE 5G | `ebba` | Snapdragon 750G | official, LineageOS 24.0 sources available |
 | Nokia 8 Sirocco | `A1N` | Snapdragon 835 | no LineageOS sources; would need a port |
-| Microsoft Surface Pro X | `lambda` | Microsoft SQ1 / SQ2 (Snapdragon 8cx based) | no official sources; our own port in progress ([surface-pro-x-lineage-os](https://github.com/Aurora-StFM/surface-pro-x-lineage-os)) |
+| Microsoft Surface Pro X | `lambda` | Microsoft SQ1 / SQ2 (Snapdragon 8cx based) | no official sources; our own port in progress ([surface-pro-x-lineage-os](https://github.com/PolarisBa/surface-pro-x-lineage-os)) |
 | ASUS ProArt PX13 | `iota` | AMD Ryzen AI (x86_64) | not supported by LineageOS (x86); Android-x86 base such as Bliss OS |
 
 The Nord CE 5G is officially supported by LineageOS 24.0, so adding it
@@ -89,7 +89,7 @@ branch.
 
 The planned look and behaviour of SomethingOS (lock screen, widgets, Quick
 Settings, home screen, Glyph and more) is documented in the
-**[wiki](https://github.com/Aurora-StFM/SomethingOS/wiki)**, along with
+**[wiki](https://github.com/PolarisBa/SomethingOS/wiki)**, along with
 installation and build instructions. The wiki is generated automatically
 from `docs/` in this repository; edit the files there.
 
@@ -130,7 +130,7 @@ repository and point the device manifest at the fork.
 
 ## Building
 
-See **[Building](https://github.com/Aurora-StFM/SomethingOS/wiki/Building)**
+See **[Building](https://github.com/PolarisBa/SomethingOS/wiki/Building)**
 in the wiki ([source](docs/Building.md)).
 
 ## Roadmap

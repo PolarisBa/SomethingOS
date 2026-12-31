@@ -8,7 +8,7 @@
     run `repo sync`. See README.md for the full steps.
 -->
 <manifest>
-    <remote name="somethingos" fetch="https://github.com/Aurora-StFM" />
+    <remote name="somethingos" fetch="https://github.com/PolarisBa" />
 
     <!-- SomethingOS vendor layer (this repository) -->
     <project name="SomethingOS"

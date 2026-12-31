@@ -70,7 +70,7 @@ So:
 - **Products are named `somethingos_<codename>`.** LineageOS only sets
   `LINEAGE_BUILD` for `lineage_*` products, so builds `export
   LINEAGE_BUILD=<codename>` after `lunch` (documented in `docs/Building.md`).
-- **Changing a LineageOS repo means forking it** to `Aurora-StFM` (same repo
+- **Changing a LineageOS repo means forking it** to `PolarisBa` (same repo
   name), a `somethingos-24.0` branch based on `lineage-24.0`, and a
   `<remove-project>` + `<project>` pair in `manifests/somethingos.xml` under
   "LineageOS repos replaced by SomethingOS forks". Keep fork diffs minimal and

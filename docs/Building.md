@@ -95,7 +95,7 @@ repo init -u https://github.com/LineageOS/android.git -b lineage-24.0 --git-lfs 
 mkdir -p .repo/local_manifests
 
 # Add SomethingOS and your device's trees
-BASE=https://raw.githubusercontent.com/Aurora-StFM/SomethingOS/somethingos-24.0/manifests
+BASE=https://raw.githubusercontent.com/PolarisBa/SomethingOS/somethingos-24.0/manifests
 DEVICE=Spacewar        # or gta4xlveu
 curl -o .repo/local_manifests/somethingos.xml "$BASE/somethingos.xml"
 curl -o ".repo/local_manifests/$DEVICE.xml" "$BASE/$DEVICE.xml"
@@ -155,7 +155,7 @@ swapped for a SomethingOS fork), download it again and sync:
 
 ```bash
 curl -o .repo/local_manifests/somethingos.xml \
-  https://raw.githubusercontent.com/Aurora-StFM/SomethingOS/somethingos-24.0/manifests/somethingos.xml
+  https://raw.githubusercontent.com/PolarisBa/SomethingOS/somethingos-24.0/manifests/somethingos.xml
 repo sync -c --force-sync <path of the changed repo>
 ```
 
